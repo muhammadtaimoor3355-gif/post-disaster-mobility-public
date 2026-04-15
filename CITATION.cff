@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or its derivative outputs, please cite as below."
+title: "Post-Disaster Mobility: Public-Data Infrastructure for Hazard and Vulnerability Aggregation"
+abstract: >
+  A reproducible public-data pipeline that builds a county-to-PUMA crosswalk
+  from Census relationship files, aggregates FEMA National Risk Index and
+  CDC Social Vulnerability Index to PUMA and migration-PUMA geographies,
+  and maps FEMA Individual Assistance disaster declarations (Hurricanes
+  Harvey and Irma) to the same geographies. Developed alongside a larger
+  HUD-funded post-hurricane residential mobility study; this repository
+  contains only the public-data components.
+authors:
+  - family-names: "Hayat"
+    given-names: "Muhammad Taimoor"
+    orcid: "https://orcid.org/0009-0001-7373-8749"
+    affiliation: "Humphrey School of Public Affairs, University of Minnesota"
+date-released: 2026-04
+license: MIT
+repository-code: "https://github.com/muhammadtaimoor3355-gif/post-disaster-mobility-public"
+keywords:
+  - FEMA National Risk Index
+  - CDC Social Vulnerability Index
+  - PUMA
+  - migration PUMA
+  - disaster mobility
+  - Stata
